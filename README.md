@@ -1,13 +1,14 @@
 # Python Calculator
 
 ## Description
-This is a simple command-line calculator built with Python. It allows users to perform basic arithmetic operations: addition, subtraction, multiplication, and division.
+This is a simple command-line calculator built with Python. It allows users to perform basic arithmetic operations: addition, subtraction, multiplication, division, and squaring numbers.
 
 ## Features
 - **Addition:** Adds two numbers.
 - **Subtraction:** Subtracts the second number from the first.
 - **Multiplication:** Multiplies two numbers.
 - **Division:** Divides the first number by the second. Includes error handling for division by zero.
+- **Exponent (Square):** Squares a single number (raises it to the power of 2).
 
 ## How to Run
 1. Make sure you have Python installed.
@@ -15,4 +16,4 @@ This is a simple command-line calculator built with Python. It allows users to p
    ```bash
    python calculator.py
    ```
-3. Follow the on-screen prompts to select an operation and enter your numbers.
+3. Follow the on-screen prompts to select an operation and enter your numbers. When you choose the exponent option, you only need to provide a single number and the calculator will return its square.
